@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                background-color: rgb(167, 184, 11);
+            }
+            #num1,#num2{
+                background-color: red;
+            }
+       #b{
+                background-color: blue;;
+            }
+        </style>
+
+    </head>
+    <body>
+
+num1<input type="text" id="num1">
+num2<input type="text" id="num2">
+<input type="button"id="b" value="ADD" onclick="add()">
+<input type="button"id="b" value="SUB" onclick="sub()">
+<input type="button"id="b" value="MULTIPLY" onclick="multiply()">
+<input type="button"id="b" value="DIVIDE" onclick="divide()">
+
+<h1>The value is</h1><p id="result">
+   
+    
+</p>
+
+        <script>
+            function add(){
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value;
+            document.getElementById("result").innerHTML=parseInt(a)+parseInt(b);
+            }
+           
+            function sub(){
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value;
+            document.getElementById("result").innerHTML=parseInt(a)-parseInt(b);
+            }
+            function multiply(){
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value;
+            document.getElementById("result").innerHTML=parseInt(a)*parseInt(b);
+            }
+            function divide(){
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value;
+            document.getElementById("result").innerHTML=parseInt(a)/parseInt(b);
+            }
+
+        </script>
+    </body>
+</html>
